@@ -2,4 +2,4 @@ module github.com/latifrons/soccerdash
 
 go 1.13
 
-require github.com/sirupsen/logrus v1.6.0
+require github.com/sirupsen/logrus v1.8.3
